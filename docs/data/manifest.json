@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 23:34:26 UTC",
+  "generatedAt": "2026-12-06 04:40:07 UTC",
   "tier": "1-github-pages",
   "fetchError": null,
   "policy": {
@@ -20,11 +20,11 @@
       "detail": "https://jipinvip1.com",
       "_meta": {
         "rating": 4.8,
-        "responseTime": 963,
+        "responseTime": 647,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 466.96,
+          "response_time_ms": 480.83,
           "error": null
         }
       }
@@ -36,11 +36,11 @@
       "detail": "https://bfzyapi.com",
       "_meta": {
         "rating": 4.6,
-        "responseTime": 1015,
+        "responseTime": 541,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 539.31,
+          "response_time_ms": 511.51,
           "error": null
         }
       }
@@ -52,11 +52,11 @@
       "detail": "https://api.wujinapi.me",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 657,
+        "responseTime": 319,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 160.9,
+          "response_time_ms": 99.32,
           "error": null
         }
       }
@@ -68,27 +68,11 @@
       "detail": "https://www.mdzyapi.com",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 1003,
+        "responseTime": 835,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 625.19,
-          "error": null
-        }
-      }
-    },
-    {
-      "name": "奶香香资源站",
-      "url": "https://naixxzy.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://naixxzy.com",
-      "_meta": {
-        "rating": 4.5,
-        "responseTime": 943,
-        "health": {
-          "is_alive": true,
-          "status_code": 200,
-          "response_time_ms": 515.43,
+          "response_time_ms": 670.59,
           "error": null
         }
       }
@@ -100,43 +84,27 @@
       "detail": "https://haohuazy.com",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 1198,
+        "responseTime": 863,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 715.75,
+          "response_time_ms": 841.26,
           "error": null
         }
       }
     },
     {
-      "name": "360资源站",
-      "url": "https://360zy.com/api.php/provide/vod",
+      "name": "奶香香资源站",
+      "url": "https://naixxzy.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://360zy.com",
+      "detail": "https://naixxzy.com",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 1336,
+        "responseTime": 836,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 1154.42,
-          "error": null
-        }
-      }
-    },
-    {
-      "name": "索尼采集站",
-      "url": "https://suonizy.net/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://suonizy.net",
-      "_meta": {
-        "rating": 4.4,
-        "responseTime": 948,
-        "health": {
-          "is_alive": true,
-          "status_code": 200,
-          "response_time_ms": 241.83,
+          "response_time_ms": 444.74,
           "error": null
         }
       }
@@ -148,11 +116,27 @@
       "detail": "http://hongniuzy2.com",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 1701,
+        "responseTime": 1199,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 210.08,
+          "response_time_ms": 305.14,
+          "error": null
+        }
+      }
+    },
+    {
+      "name": "索尼采集站",
+      "url": "https://suonizy.net/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://suonizy.net",
+      "_meta": {
+        "rating": 4.4,
+        "responseTime": 587,
+        "health": {
+          "is_alive": true,
+          "status_code": 200,
+          "response_time_ms": 299.53,
           "error": null
         }
       }
@@ -164,11 +148,27 @@
       "detail": "https://apilj.com",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 1662,
+        "responseTime": 1194,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 851.08,
+          "response_time_ms": 837.86,
+          "error": null
+        }
+      }
+    },
+    {
+      "name": "360资源站",
+      "url": "https://360zy.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://360zy.com",
+      "_meta": {
+        "rating": 4.5,
+        "responseTime": 1235,
+        "health": {
+          "is_alive": true,
+          "status_code": 200,
+          "response_time_ms": 1117.23,
           "error": null
         }
       }
@@ -180,27 +180,27 @@
       "detail": "http://zuidazy.me",
       "_meta": {
         "rating": 4.5,
-        "responseTime": 772,
+        "responseTime": 483,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 191.18,
+          "response_time_ms": 310.72,
           "error": null
         }
       }
     },
     {
-      "name": "JKUN资源站",
-      "url": "https://jkunzyapi.com/api.php/provide/vod",
+      "name": "天涯影视资源站",
+      "url": "https://tyyszyapi.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://jkunzyapi.com",
+      "detail": "https://tyyszyapi.com",
       "_meta": {
         "rating": 4.4,
-        "responseTime": 794,
+        "responseTime": 303,
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 161.08,
+          "response_time_ms": 265.83,
           "error": null
         }
       }
