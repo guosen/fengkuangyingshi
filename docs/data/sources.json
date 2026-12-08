@@ -21,22 +21,10 @@
       "detail": "https://api.wujinapi.me"
     },
     {
-      "name": "魔都资源站",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://www.mdzyapi.com"
-    },
-    {
       "name": "豪华资源站",
       "url": "https://haohuazy.com/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://haohuazy.com"
-    },
-    {
-      "name": "奶香香资源站",
-      "url": "https://naixxzy.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://naixxzy.com"
     },
     {
       "name": "辣椒资源站",
@@ -45,10 +33,10 @@
       "detail": "https://apilj.com"
     },
     {
-      "name": "红牛资源站",
-      "url": "http://hongniuzy2.com/api.php/provide/vod",
+      "name": "奶香香资源站",
+      "url": "https://naixxzy.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "http://hongniuzy2.com"
+      "detail": "https://naixxzy.com"
     },
     {
       "name": "360资源站",
@@ -57,10 +45,10 @@
       "detail": "https://360zy.com"
     },
     {
-      "name": "索尼采集站",
-      "url": "https://suonizy.net/api.php/provide/vod",
+      "name": "最大资源站",
+      "url": "http://zuidazy.me/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://suonizy.net"
+      "detail": "http://zuidazy.me"
     },
     {
       "name": "天涯影视资源站",
@@ -69,10 +57,22 @@
       "detail": "https://tyyszyapi.com"
     },
     {
-      "name": "最大资源站",
-      "url": "http://zuidazy.me/api.php/provide/vod",
+      "name": "索尼采集站",
+      "url": "https://suonizy.net/api.php/provide/vod",
       "isAdult": false,
-      "detail": "http://zuidazy.me"
+      "detail": "https://suonizy.net"
+    },
+    {
+      "name": "红牛资源站",
+      "url": "http://hongniuzy2.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "http://hongniuzy2.com"
+    },
+    {
+      "name": "魔都资源站",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://www.mdzyapi.com"
     }
   ],
   "liveSources": []
