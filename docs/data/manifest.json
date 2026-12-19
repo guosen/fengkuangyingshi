@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19 11:11:14 UTC",
+  "generatedAt": "2026-12-19 16:11:29 UTC",
   "tier": "1-github-pages",
   "fetchError": null,
   "policy": {
@@ -24,7 +24,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 389.03,
+          "response_time_ms": 524.34,
           "error": null
         }
       }
@@ -40,7 +40,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 410.35,
+          "response_time_ms": 607.67,
           "error": null
         }
       }
@@ -56,7 +56,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 91.72,
+          "response_time_ms": 170.48,
           "error": null
         }
       }
@@ -72,7 +72,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 213.16,
+          "response_time_ms": 327.46,
           "error": null
         }
       }
@@ -88,7 +88,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 600.85,
+          "response_time_ms": 822.28,
           "error": null
         }
       }
@@ -104,7 +104,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 956.81,
+          "response_time_ms": 630.28,
           "error": null
         }
       }
@@ -120,7 +120,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 797.04,
+          "response_time_ms": 882.05,
           "error": null
         }
       }
@@ -136,7 +136,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 214.28,
+          "response_time_ms": 322.19,
           "error": null
         }
       }
@@ -152,7 +152,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 273.54,
+          "response_time_ms": 320.52,
           "error": null
         }
       }
@@ -168,7 +168,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 103.89,
+          "response_time_ms": 163.11,
           "error": null
         }
       }
@@ -184,7 +184,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 192.59,
+          "response_time_ms": 231.8,
           "error": null
         }
       }
@@ -198,10 +198,10 @@
         "rating": 4.5,
         "responseTime": 629,
         "health": {
-          "is_alive": false,
-          "status_code": null,
-          "response_time_ms": 8063.82,
-          "error": "HTTPConnectionPool(host='zuidazy.me', port=80): Read timed out. (read timeout=8.0)"
+          "is_alive": true,
+          "status_code": 200,
+          "response_time_ms": 309.01,
+          "error": null
         }
       }
     }
