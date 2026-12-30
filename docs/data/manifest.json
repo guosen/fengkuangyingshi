@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 13:19:00 UTC",
+  "generatedAt": "2026-12-30 23:25:46 UTC",
   "tier": "1-github-pages",
   "fetchError": null,
   "policy": {
@@ -22,10 +22,10 @@
         "rating": 4.8,
         "responseTime": 648,
         "health": {
-          "is_alive": false,
-          "status_code": null,
-          "response_time_ms": 8040.23,
-          "error": "HTTPSConnectionPool(host='jipinvip1.com', port=443): Read timed out. (read timeout=8.0)"
+          "is_alive": true,
+          "status_code": 200,
+          "response_time_ms": 494.99,
+          "error": null
         }
       }
     },
@@ -40,7 +40,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 286.28,
+          "response_time_ms": 74.76,
           "error": null
         }
       }
@@ -56,7 +56,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 147.97,
+          "response_time_ms": 124.17,
           "error": null
         }
       }
@@ -72,7 +72,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 601.25,
+          "response_time_ms": 580.53,
           "error": null
         }
       }
@@ -88,7 +88,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 694.67,
+          "response_time_ms": 706.44,
           "error": null
         }
       }
@@ -104,7 +104,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 1563.8,
+          "response_time_ms": 1229.37,
           "error": null
         }
       }
@@ -120,7 +120,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 905.48,
+          "response_time_ms": 918.19,
           "error": null
         }
       }
@@ -136,7 +136,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 257.65,
+          "response_time_ms": 303.52,
           "error": null
         }
       }
@@ -152,7 +152,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 178.64,
+          "response_time_ms": 287.5,
           "error": null
         }
       }
@@ -168,7 +168,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 129.27,
+          "response_time_ms": 106.22,
           "error": null
         }
       }
@@ -184,7 +184,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 201.75,
+          "response_time_ms": 211.57,
           "error": null
         }
       }
@@ -200,7 +200,7 @@
         "health": {
           "is_alive": true,
           "status_code": 200,
-          "response_time_ms": 253.24,
+          "response_time_ms": 206.53,
           "error": null
         }
       }
