@@ -21,16 +21,22 @@
       "detail": "https://api.wujinapi.me"
     },
     {
+      "name": "豪华资源站",
+      "url": "https://haohuazy.com/api.php/provide/vod",
+      "isAdult": false,
+      "detail": "https://haohuazy.com"
+    },
+    {
       "name": "魔都资源站",
       "url": "https://www.mdzyapi.com/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://www.mdzyapi.com"
     },
     {
-      "name": "豪华资源站",
-      "url": "https://haohuazy.com/api.php/provide/vod",
+      "name": "辣椒资源站",
+      "url": "https://apilj.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://haohuazy.com"
+      "detail": "https://apilj.com"
     },
     {
       "name": "红牛资源站",
@@ -45,34 +51,28 @@
       "detail": "https://suonizy.net"
     },
     {
-      "name": "辣椒资源站",
-      "url": "https://apilj.com/api.php/provide/vod",
-      "isAdult": false,
-      "detail": "https://apilj.com"
-    },
-    {
       "name": "360资源站",
       "url": "https://360zy.com/api.php/provide/vod",
       "isAdult": false,
       "detail": "https://360zy.com"
     },
     {
-      "name": "金鹰资源站",
-      "url": "https://jyzyapi.com/provide/vod",
+      "name": "天涯影视资源站",
+      "url": "https://tyyszyapi.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://jyzyapi.com"
+      "detail": "https://tyyszyapi.com"
     },
     {
-      "name": "奶香香资源站",
-      "url": "https://naixxzy.com/api.php/provide/vod",
+      "name": "樱花资源站",
+      "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "https://naixxzy.com"
+      "detail": "https://m3u8.apiyhzy.com"
     },
     {
-      "name": "最大资源站",
-      "url": "http://zuidazy.me/api.php/provide/vod",
+      "name": "JKUN资源站",
+      "url": "https://jkunzyapi.com/api.php/provide/vod",
       "isAdult": false,
-      "detail": "http://zuidazy.me"
+      "detail": "https://jkunzyapi.com"
     }
   ],
   "liveSources": []
